@@ -12,7 +12,7 @@
 
 ## 🚀 Currently Building:
 
-- [Canzey](https://github.com/usamajaved357/Canzey) – A full-stack cross-platform e-commerce app built with Flutter and React/Next.js admin panel, enabling seamless shopping experience, real-time order management, and integrated cross-platform delivery.
+- [Canzey](https://github.com/usamajaved357/Canzey-AdminPanel) – A full-stack cross-platform e-commerce app built with Flutter and React/Next.js admin panel, enabling seamless shopping experience, real-time order management, and integrated cross-platform delivery.
 
 ---
 
