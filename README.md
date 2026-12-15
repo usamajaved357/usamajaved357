@@ -47,3 +47,8 @@ Chrome extension that writes cover letters inside Upwork's proposal field, audit
 
 ### 📦 Open source
 [DropdownTextField](https://github.com/usamajaved357/DropdownTextField) and [FloatingLabelTextField](https://github.com/usamajaved357/FloatingLabelTextField): SwiftUI components, installable with Swift Package Manager
+
+---
+
+### 📫 Work with me
+Building a SaaS, a marketplace tool or a mobile app? [LinkedIn](https://www.linkedin.com/in/usamajaved357/) · [Upwork](https://www.upwork.com/freelancers/~015011562a5e20b980)
