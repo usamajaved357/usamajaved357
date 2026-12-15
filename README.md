@@ -2,7 +2,7 @@
 
 **Full-Stack Product Engineer.** I build AI-powered SaaS, marketplace and e-commerce integrations, and web and mobile apps, from database to App Store.
 
-Lead engineer at [Switch To Future](https://www.switchtofuture.com) · Top Rated on Upwork · 100% Job Success
+Lead engineer at [Switch To Future](https://www.linkedin.com/company/109557915) · Top Rated on Upwork · 100% Job Success
 
 ---
 
