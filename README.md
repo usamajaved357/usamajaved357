@@ -1,93 +1,46 @@
-<div align="center">
+# Hi, I'm Usama 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=0EA5E9&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Usama+Javed;Full+Stack+Lead+Engineer;From+Design+to+Deployment)](https://git.io/typing-svg)
+**Full-Stack Product Engineer.** I build AI-powered SaaS, marketplace and e-commerce integrations, and web and mobile apps, from database to App Store.
 
-<h3>Full Stack Lead Engineer | Flutter · Swift · Node.js · React</h3>
-
-<p align="left">With <strong>6+ years of experience</strong>, I design and build scalable <strong>mobile and web applications</strong> using <strong>Flutter, Swift, SwiftUI, Node.js, and React</strong>. I have successfully launched <strong>20+ applications</strong> across fintech, ride-hailing, health, and e-commerce — handling everything from backend APIs to App Store deployment, taking products from <strong>Figma wireframes</strong> all the way to production.</p>
-
-</div>
-
-------
-
-## 🚀 Currently Building:
-
-- [Canzey](https://github.com/usamajaved357/Canzey-AdminPanel) – A full-stack cross-platform e-commerce app built with Flutter and React/Next.js admin panel, enabling seamless shopping experience, real-time order management, and integrated cross-platform delivery.
+Lead engineer at [Switch To Future](https://www.switchtofuture.com) · Top Rated on Upwork · 100% Job Success
 
 ---
 
-## 🌐 Socials
+### 🚀 Featured work
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/usama-javed-37a51819b/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://x.com/mrusama_357)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/hazratEusama/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=google-chrome&logoColor=white)](https://www.switchtofuture.com)
-[![Email](https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoft-outlook&logoColor=white)](mailto:usamachswl@outlook.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/923081011000)
+**[SellingSquads](https://sellingsquads.com)**: AI SaaS for eBay dropshipping teams  
+Multi-tenant platform: AI-written listings from a competitor and a supplier link, publishing through the eBay REST and Trading APIs, then orders, sourcing, refunds and cases in one place. Live with real seller teams.  
+`Node.js` `Express` `PostgreSQL` `Next.js` `Claude API` `eBay APIs` `AliExpress API` `Stripe` `Cloudflare R2` `Railway`
 
-----
+**Canzey**: e-commerce app with prize draws, built for an overseas client  
+Flutter app for iOS and Android, an Express and MySQL API, and a React admin panel. Firebase auth with Google, Apple and phone sign-in, plus push notifications.  
+`Flutter` `Node.js` `Express` `MySQL` `React` `Firebase`
 
-## 💻 Tech Stack
+**[Shark Driving School](https://www.sharkdrivingschools.com)**: website and booking system for a Manchester driving school  
+Fast static marketing site, local area pages and online lesson booking, running on the Cloudflare edge.  
+`Astro` `TypeScript` `Hono` `Cloudflare Workers` `D1` · [repo](https://github.com/usamajaved357/sharkDrivingSchool)
 
-### 🧠 Languages
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F54A2A?style=flat-square&logo=swift&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+**[Tollbugata](https://apps.apple.com/us/app/tollbugata/id6759069667)**: stock market app for Norwegian investors  
+Built from scratch for an Upwork client: design, SwiftUI app, Firebase backend, StoreKit 2 subscriptions, App Store release.  
+`Swift` `SwiftUI` `Firebase` `StoreKit 2`
 
-### 📱 Mobile / Web Frameworks
-![Flutter](https://img.shields.io/badge/Flutter-054C7F?style=flat-square&logo=flutter&logoColor=57C4F8)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-F54A2A?style=flat-square&logo=swift&logoColor=white)
-![UIKit](https://img.shields.io/badge/UIKit-007AFF?style=flat-square&logo=apple&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-417E38?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
-
-### 🗄️ Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-00ED64?style=flat-square&logo=mongodb&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00618A?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black)
-
-### ☁️ Hosting & DevOps
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=black)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-### 🎨 Design & Tooling
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![StoreKit](https://img.shields.io/badge/StoreKit%202-F54A2A?style=flat-square&logo=apple&logoColor=white)
+**[PropWise](https://github.com/usamajaved357/proWise)**: AI proposal writer for Upwork freelancers  
+Chrome extension, Node.js server with the Claude API, landing page and Paddle subscription billing.  
+`Chrome Extension` `Node.js` `Claude API` `Paddle`
 
 ---
 
-## 📱 Favourite Project: Celeb App
+### 🧰 What I work with
 
-🧠 **Celeb App** is my most exciting project to date – a feature-rich **SwiftUI social rental platform** specifically designed for curators and customers to **rent and sell goods** across the USA.
+**Web:** React, Next.js, Astro, TypeScript, Node.js, Express, Hono  
+**Mobile:** Flutter, Swift, SwiftUI, React Native  
+**Data and infra:** PostgreSQL, MySQL, Firebase, Cloudflare (Workers, D1, R2), Railway, AWS  
+**Integrations:** Stripe, Paddle, eBay APIs, StoreKit, OAuth, Claude and OpenAI APIs
 
-🎯 The vision is to empower users to list, discover, and transact on high-value items, with a seamless social-commerce experience built entirely in **Swift and SwiftUI** with clean architecture and real-time capabilities.
+### 📦 Open source
+[DropdownTextField](https://github.com/usamajaved357/DropdownTextField) and [FloatingLabelTextField](https://github.com/usamajaved357/FloatingLabelTextField): SwiftUI components, installable with Swift Package Manager
 
-🔗 [GitHub Repo](https://github.com/CelebApp/Celeb_iOS)
+---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=usamajaved357&theme=radical&hide_border=true" width="48%"/>
-  &nbsp;
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=usamajaved357&theme=react-dark&hide_border=true&height=500" width="48%"/>
-</p>
-
----- 
-
-<p align="center">⚡ Fun fact: I deploy on Fridays and it always works :)</p>
-
-![Profile views](https://komarev.com/ghpvc/?username=usamajaved357&label=Profile%20views&color=0e75b6&style=flat)
-
+### 📫 Work with me
+Building a SaaS, a marketplace tool or a mobile app? [LinkedIn](https://www.linkedin.com/in/usamajaved357/) · [Upwork](https://www.upwork.com/freelancers/~015011562a5e20b980)
