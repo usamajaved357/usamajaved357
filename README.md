@@ -12,9 +12,9 @@ Lead engineer at [Switch To Future](https://www.switchtofuture.com) · Top Rated
 Multi-tenant platform: AI-written listings from a competitor and a supplier link, publishing through the eBay REST and Trading APIs, then orders, sourcing, refunds and cases in one place. Live with real seller teams.  
 `Node.js` `Express` `PostgreSQL` `Next.js` `Claude API` `eBay APIs` `AliExpress API` `Stripe` `Cloudflare R2` `Railway`
 
-**[Canzey](https://admin.canzey.com)**: e-commerce app with prize draws, built for an overseas client  
-Flutter app for iOS and Android, an Express and MySQL API, and a React admin panel. Firebase auth with Google, Apple and phone sign-in, plus push notifications. Admin panel live, app in beta testing.  
-`Flutter` `Node.js` `Express` `MySQL` `React` `Firebase`
+**[Canzey](https://play.google.com/store/apps/details?id=com.canzey.app)**: e-commerce app with prize draws, built for an overseas client  
+Flutter app for iOS and Android, an Express and MySQL API, and a React admin panel. Firebase auth with Google, Apple and phone sign-in, plus push notifications.  
+`Flutter` `Node.js` `Express` `MySQL` `React` `Firebase` · [Google Play](https://play.google.com/store/apps/details?id=com.canzey.app) · [admin panel](https://admin.canzey.com)
 
 **[Shark Driving School](https://www.sharkdrivingschools.com)**: website and booking system for a Manchester driving school  
 Fast static marketing site, local area pages and online lesson booking, running on the Cloudflare edge.  
