@@ -8,7 +8,7 @@ Lead engineer at [Switch To Future](https://www.linkedin.com/company/109557915) 
 
 ### 🚀 Featured work
 
-**[SellingSquads](https://sellingsquads.com)**: AI SaaS for eBay dropshipping teams  
+**[Selling Squads](https://sellingsquads.com)**: AI SaaS for eBay dropshipping teams  
 Multi-tenant platform: AI-written listings from a competitor and a supplier link, publishing through the eBay REST and Trading APIs, then orders, sourcing, refunds and cases in one place. Live with real seller teams.  
 `Node.js` `Express` `PostgreSQL` `Next.js` `Claude API` `eBay APIs` `AliExpress API` `Stripe` `Cloudflare R2` `Railway`
 
