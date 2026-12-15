@@ -32,9 +32,7 @@ Chrome extension that writes cover letters inside Upwork's proposal field, audit
 
 ### 📸 A look at the work
 
-| SellingSquads | Canzey | Shark Driving School |
-|---|---|---|
-| [<img src="https://github.com/usamajaved357/portfolio/raw/main/sellingsquads/2-overview.jpg" alt="SellingSquads dashboard">](https://github.com/usamajaved357/portfolio#sellingsquads) | [<img src="https://github.com/usamajaved357/portfolio/raw/main/canzey/admin-dashboard.jpg" alt="Canzey admin panel">](https://github.com/usamajaved357/portfolio#canzey) | [<img src="https://github.com/usamajaved357/portfolio/raw/main/shark/1-home.jpg" alt="Shark Driving School website">](https://github.com/usamajaved357/portfolio#shark-driving-school) |
+<table><tr><td><a href="https://github.com/usamajaved357/portfolio#sellingsquads"><img src="https://github.com/usamajaved357/portfolio/raw/main/showcase/thumb-sellingsquads.jpg" alt="SellingSquads"></a></td><td><a href="https://github.com/usamajaved357/portfolio#canzey"><img src="https://github.com/usamajaved357/portfolio/raw/main/showcase/thumb-canzey.jpg" alt="Canzey"></a></td><td><a href="https://github.com/usamajaved357/portfolio#shark-driving-school"><img src="https://github.com/usamajaved357/portfolio/raw/main/showcase/thumb-shark.jpg" alt="Shark Driving School"></a></td></tr></table>
 
 **[See every project with screenshots and stack →](https://github.com/usamajaved357/portfolio)**
 
@@ -49,8 +47,3 @@ Chrome extension that writes cover letters inside Upwork's proposal field, audit
 
 ### 📦 Open source
 [DropdownTextField](https://github.com/usamajaved357/DropdownTextField) and [FloatingLabelTextField](https://github.com/usamajaved357/FloatingLabelTextField): SwiftUI components, installable with Swift Package Manager
-
----
-
-### 📫 Work with me
-Building a SaaS, a marketplace tool or a mobile app? [LinkedIn](https://www.linkedin.com/in/usamajaved357/) · [Upwork](https://www.upwork.com/freelancers/~015011562a5e20b980)
