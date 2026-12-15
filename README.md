@@ -24,8 +24,8 @@ Fast static marketing site, local area pages and online lesson booking, running 
 Built from scratch for an Upwork client: design, SwiftUI app, Firebase backend, StoreKit 2 subscriptions, App Store release.  
 `Swift` `SwiftUI` `Firebase` `StoreKit 2`
 
-**[PropWise](https://github.com/usamajaved357/proWise)**: AI proposal writer for Upwork freelancers  
-Chrome extension, Node.js server with the Claude API, landing page and Paddle subscription billing.  
+**[SnagAI](https://snagai.pro)**: AI assistant for Upwork freelancers and agencies  
+Chrome extension that writes cover letters inside Upwork's proposal field, audits job posts and profiles, and sends job alerts. Live with paid plans.  
 `Chrome Extension` `Node.js` `Claude API` `Paddle`
 
 ---
